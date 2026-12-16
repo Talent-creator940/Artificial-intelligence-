@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TalentC Premium Vision</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+<header>
+<div class="avatar">T</div>
+<div><b>TalentC AI</b><small>online • Premium Vision • Voice + Pictures</small></div>
+</header>
+<div class="chips">
+<button type="button" data-q="menu">Menu</button>
+<button type="button" data-q="weather Harare">Weather</button>
+<button type="button" data-q="news Zimbabwe">News</button>
+<button type="button" data-q="music: Holy Ten">Music</button>
+<button type="button" data-q="teach: fractions">Teach me</button>
+<button type="button" data-q="predict: 10,12,15,19">Predict</button>
+</div>
+<main id="chat"></main>
+<form id="form">
+<label class="round" title="Add picture, voice, PDF">+
+<input id="file" type="file" accept="image/*,audio/*,video/*,.pdf,.docx,.txt" hidden>
+</label>
+<input id="input" placeholder="Message, or tap mic and speak" autocomplete="off">
+<button type="button" id="mic" class="round" title="Voice recording">🎤</button>
+<button type="submit" class="round" title="Send">➤</button>
+</form>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
